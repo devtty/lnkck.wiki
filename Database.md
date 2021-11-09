@@ -7,6 +7,7 @@
 |URL|
 |lastCheck|
 |lastCheckResult|
+|lastVisual|
 
 |Config|
 |------|
